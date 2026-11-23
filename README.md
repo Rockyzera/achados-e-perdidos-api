@@ -25,7 +25,7 @@ O sistema organiza os dados em três partes:
 
 Cada item precisa estar ligado a uma categoria e a um local. Uma categoria ou local pode ser usado em vários itens.
 
-## Regras de negócio em linguagem simples
+## Regras de negócio
 
 1. **Um item começa como “ABERTO”.** Esse é o status inicial quando o registro é criado.
 2. **O status segue um caminho definido.** Um item aberto pode passar para “EM_CONTATO” ou “CANCELADO”. Quando já está em contato, pode passar para “RESOLVIDO” ou “CANCELADO”. Um item resolvido ou cancelado não pode mudar de status novamente.
